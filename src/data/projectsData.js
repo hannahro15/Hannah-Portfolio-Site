@@ -3,7 +3,7 @@ export const solo_projects = [
     {
         id: "music_theory_app",
         title: "Music Theory App",
-        image: `${process.env.PUBLIC_URL}/images/placeholder-image-musictheory.png`,
+        image: `${process.env.PUBLIC_URL}/images/music-theory-app.webp`,
         description: "Comprehensive music theory learning application with interactive lessons, activities and quizzes. Built with React for a dynamic user experience, featuring responsive design and multimedia content to enhance musical education. Used VexFlow to render musical notation, with AI assistance for some of the VexFlow notation and a few other parts.",
         technologies: ["React", "React Router", "Vite", "JavaScript", "HTML", "CSS", "Bootstrap", "VexFlow"],
         status: "In Progress",
