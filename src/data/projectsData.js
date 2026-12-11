@@ -1,6 +1,16 @@
 // Project data for the portfolio
 export const solo_projects = [
     {
+        id: "job_tools_platform",
+        title: "Job Tools Platform",
+        image: `${process.env.PUBLIC_URL}/images/job-tools-platform.webp`,
+        description: "Full-stack job search platform built with neurodivergent job seekers in mind. Includes an application tracker, a notes page and an interview prep page, with secure sign-in through Clerk and data stored in a PostgreSQL database.",
+        technologies: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Clerk", "PostgreSQL", "Drizzle ORM", "Vitest"],
+        status: "In Progress",
+        github: "https://github.com/hannahro15/job-tools-platform",
+        demo: "https://job-tools-platform.vercel.app"
+    },
+    {
         id: "music_theory_app",
         title: "Music Theory App",
         image: `${process.env.PUBLIC_URL}/images/music-theory-app.webp`,
