@@ -148,7 +148,7 @@ export const open_source_projects = [
         id: "open_source_discovery_platform",
         title: "Open Source Discovery Platform",
         role: "Creator and Maintainer",
-        image: `${process.env.PUBLIC_URL}/images/open-source-discovery-platform.png`,
+        image: `${process.env.PUBLIC_URL}/images/open-source-discovery-platform.webp`,
         description: "A site for finding small open source projects that want contributors. Maintainers submit their projects, and each one is reviewed before it's listed. Started in December 2026 as open source from day one under the MIT licence.",
         technologies: ["Next.js", "React", "TypeScript", "HTML", "Tailwind CSS", "Vercel"],
         status: "In Progress",
