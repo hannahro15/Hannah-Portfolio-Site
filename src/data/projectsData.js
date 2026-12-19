@@ -149,7 +149,7 @@ export const open_source_projects = [
         title: "Musical Match Saga",
         role: "Creator and Maintainer",
         image: `${process.env.PUBLIC_URL}/images/musical-match-saga.png`,
-        description: "A fun and addictive music-themed match-3 puzzle game built with JavaScript, HTML, and CSS with AI assistance. Players swap adjacent musical notes to create matches of three or more, progressing through levels with increasing difficulty. Features vibrant graphics, engaging sound effects, and responsive design for an enjoyable gaming experience across devices. The game logic is covered by a Jest test suite that runs automatically, and the game respects the reduced-motion setting. Started in December 2025 and made open source in November 2026 under the MIT licence, and has since merged pull requests from other developers.",
+        description: "A fun and addictive music-themed match-3 puzzle game built with JavaScript, HTML, and CSS with AI assistance. Players swap adjacent musical notes to create matches of three or more, progressing through levels with increasing difficulty. Features vibrant graphics, engaging sound effects, and responsive design for an enjoyable gaming experience across devices. The game logic is covered by a Jest test suite that I run before each deploy, and the game respects the reduced-motion setting. Started in December 2025 and made open source in November 2026 under the MIT licence, and has since merged pull requests from other developers.",
         technologies: ["JavaScript", "HTML", "CSS", "Jest", "ESLint"],
         github: "https://github.com/hannahro15/Musical-Match-Saga",
         demo: "https://hannahro15.github.io/Musical-Match-Saga/"
