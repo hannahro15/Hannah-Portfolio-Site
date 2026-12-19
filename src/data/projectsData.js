@@ -145,12 +145,24 @@ export const hack_projects = [
 
 export const open_source_projects = [
     {
+        id: "open_source_discovery_platform",
+        title: "Open Source Discovery Platform",
+        role: "Creator and Maintainer",
+        image: `${process.env.PUBLIC_URL}/images/open-source-discovery-platform.png`,
+        description: "A site for finding small open source projects that want contributors. Maintainers submit their projects, and each one is reviewed before it's listed. Started in December 2026 as open source from day one under the MIT licence.",
+        technologies: ["Next.js", "React", "TypeScript", "HTML", "Tailwind CSS", "Vercel"],
+        status: "In Progress",
+        github: "https://github.com/hannahro15/open-source-discovery-platform",
+        demo: "https://open-source-discovery-platform.vercel.app/"
+    },
+    {
         id: "musical_match_saga",
         title: "Musical Match Saga",
         role: "Creator and Maintainer",
         image: `${process.env.PUBLIC_URL}/images/musical-match-saga.png`,
         description: "A fun and addictive music-themed match-3 puzzle game built with JavaScript, HTML, and CSS with AI assistance. Players swap adjacent musical notes to create matches of three or more, progressing through levels with increasing difficulty. Features vibrant graphics, engaging sound effects, and responsive design for an enjoyable gaming experience across devices. The game logic is covered by a Jest test suite that I run before each deploy, and the game respects the reduced-motion setting. Started in December 2025 and made open source in November 2026 under the MIT licence, and has since merged pull requests from other developers.",
         technologies: ["JavaScript", "HTML", "CSS", "Jest", "ESLint"],
+        status: "In Progress",
         github: "https://github.com/hannahro15/Musical-Match-Saga",
         demo: "https://hannahro15.github.io/Musical-Match-Saga/"
     },
