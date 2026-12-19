@@ -138,7 +138,7 @@ export const hack_projects = [
         description: "Star Wars-themed gaming platform featuring three interactive games: Wordle, Whack-a-Mole, and memory challenges. Collaborative hackathon project showcasing JavaScript game development, responsive design, and team coordination under tight deadlines.",
         technologies: ["HTML", "CSS", "JavaScript"],
         role: "Participant",
-        github: "https://github.com/stephendawsondev/jedi-academy?tab=readme-ov-file",
+        github: "https://github.com/stephendawsondev/jedi-academy",
         demo: "https://stephendawsondev.github.io/jedi-academy/index.html"
     }
 ];

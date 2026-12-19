@@ -10,7 +10,7 @@ function Home() {
 
     return (
         <main className="home">
-            <img src={profilePic} alt="Photo of Hannah Olbrich" fetchPriority="high" className="profile-pic" />
+            <img src={profilePic} alt="Hannah Olbrich" fetchPriority="high" className="profile-pic" />
             <h1>Hannah Olbrich</h1>
             <p className="subtitle">Full-Stack Developer</p>
             <p><em>I build web apps with React, Python and Django, bringing a musician's attention to detail.</em></p>
