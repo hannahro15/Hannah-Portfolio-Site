@@ -13,16 +13,9 @@ function Projects() {
             <h1 id="projects-title">My Projects</h1>
             <section>
                 <h2>Individual Projects</h2>
+                <p className="section-intro">Projects I designed and built on my own, from full-stack apps to music learning tools.</p>
                 <div className="projects-grid">
                 {solo_projects.map((project) => (
-                    <ProjectCard key={project.id} project={project} />
-                ))}
-                </div>
-            </section>
-            <section>
-                <h2>Hackathon Projects</h2>
-                <div className="projects-grid">
-                {hack_projects.map((project) => (
                     <ProjectCard key={project.id} project={project} />
                 ))}
                 </div>
@@ -36,6 +29,16 @@ function Projects() {
                 ))}
                 </div>
             </section>
+            <section>
+                <h2>Hackathon Projects</h2>
+                <p className="section-intro">Team projects from six Code Institute hackathons. I was Scrum Master on four teams, and all four placed in the top three: two wins, a 2nd and a 3rd place.</p>
+                <div className="projects-grid">
+                {hack_projects.map((project) => (
+                    <ProjectCard key={project.id} project={project} />
+                ))}
+                </div>
+            </section>
+            
         </main>
     );
 }
