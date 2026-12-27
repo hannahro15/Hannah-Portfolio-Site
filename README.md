@@ -27,7 +27,7 @@ Visit the live site: [https://hannahro15.github.io/Hannah-Portfolio-Site](https:
 ## 🚀 Development
 
 ### Prerequisites
-- Node.js (v22.12 or higher)
+- Node.js 24 (LTS): run `nvm use` to switch
 - npm
 
 ### Installation
