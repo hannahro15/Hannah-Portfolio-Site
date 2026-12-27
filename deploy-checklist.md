@@ -4,7 +4,7 @@ Follow these steps in order for reliable deployment:
 
 ## Before Deploying:
 1. ✅ Save all your files
-2. ✅ Test locally with `npm start`
+2. ✅ Test locally with `npm run dev`
 3. ✅ Check for any console errors
 
 ## Deployment Steps:

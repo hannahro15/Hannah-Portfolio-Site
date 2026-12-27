@@ -27,7 +27,7 @@ Visit the live site: [https://hannahro15.github.io/Hannah-Portfolio-Site](https:
 ## 🚀 Development
 
 ### Prerequisites
-- Node.js (v18 or higher)
+- Node.js (v22.12 or higher)
 - npm
 
 ### Installation
@@ -42,11 +42,11 @@ cd Hannah-Portfolio-Site
 npm install
 
 # Start development server
-npm start
+npm run dev
 ```
 
 ### Available Scripts
-- `npm start` - Runs the app in development mode
+- `npm run dev` - Runs the app in development mode
 - `npm run build` - Builds the app for production
 - `npm run deploy` - Deploys to GitHub Pages
 
