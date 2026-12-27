@@ -3,7 +3,7 @@ export const solo_projects = [
     {
         id: "job_tools_platform",
         title: "Job Tools Platform",
-        image: `${process.env.PUBLIC_URL}/images/job-tools-platform.webp`,
+        image: `${import.meta.env.BASE_URL}images/job-tools-platform.webp`,
         description: "A job search platform designed with neurodivergent job seekers in mind. Includes an application tracker, notes and interview prep pages, and secure sign-in.",
         technologies: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Clerk", "PostgreSQL", "Drizzle ORM", "Vitest"],
         status: "In Progress",
@@ -13,7 +13,7 @@ export const solo_projects = [
     {
         id: "music_theory_app",
         title: "Music Theory App",
-        image: `${process.env.PUBLIC_URL}/images/music-theory-app.webp`,
+        image: `${import.meta.env.BASE_URL}images/music-theory-app.webp`,
         description: "An app for learning music theory through interactive lessons, activities and quizzes. Notation is rendered with VexFlow.",
         technologies: ["React", "React Router", "Vite", "JavaScript", "HTML", "CSS", "Bootstrap", "VexFlow"],
         status: "In Progress",
@@ -23,7 +23,7 @@ export const solo_projects = [
     {
         id: "ready_steady_eat",    
         title: "Ready, Steady, Eat",
-        image: `${process.env.PUBLIC_URL}/images/ready-steady-eat.webp`,
+        image: `${import.meta.env.BASE_URL}images/ready-steady-eat.webp`,
         description: "A food delivery demo with user accounts, a shopping cart, order management and Stripe checkout. Images are stored and served with AWS. Payments are in test mode only, so please don't enter real card details.",
         technologies: ["HTML", "CSS", "JavaScript", "jQuery", "Bootstrap", "Python", "Django", "PostgreSQL", "AWS", "Stripe"],
         github: "https://github.com/hannahro15/ready-steady-eat",
@@ -32,7 +32,7 @@ export const solo_projects = [
      {
         id: "theme_parks_ride_reviews_site",
         title: "Theme Parks Ride Reviews Site",
-        image: `${process.env.PUBLIC_URL}/images/uk-rides-reviews-hub.webp`,
+        image: `${import.meta.env.BASE_URL}images/uk-rides-reviews-hub.webp`,
         description: "A review site for UK theme park rides, where visitors can create an account, share their ride experiences and read other people's.",
         technologies: ["HTML", "CSS", "Bootstrap", "Python", "Flask", "MongoDB"],
         github: "https://github.com/hannahro15/Theme-park-ride-reviews-site",
@@ -41,7 +41,7 @@ export const solo_projects = [
      {
         id: "movies_api_project",
         title: "Movies API project",
-        image: `${process.env.PUBLIC_URL}/images/movies-api-project.webp`,
+        image: `${import.meta.env.BASE_URL}images/movies-api-project.webp`,
         description: "A film search app. Search by title to see each film's poster, title and release year, using data from the OMDb API.",
         technologies: ["React", "Vite", "JavaScript", "HTML", "CSS", "Bootstrap", "OMDb API"],
         github: "https://github.com/hannahro15/movies-api-project",
@@ -50,7 +50,7 @@ export const solo_projects = [
     {
         id: "personal_portfolio",
         title: "Personal Portfolio",
-        image: `${process.env.PUBLIC_URL}/images/portfolio-site.webp`,
+        image: `${import.meta.env.BASE_URL}images/portfolio-site.webp`,
         description: "A responsive React portfolio bringing together my individual, open source and hackathon projects.",
         technologies: ["React", "JavaScript", "HTML", "CSS", "Bootstrap"],
         github: "https://github.com/hannahro15/Hannah-Portfolio-Site",
@@ -59,7 +59,7 @@ export const solo_projects = [
     {
         id: "manchester_tourist_site",
         title: "Manchester Tourist Site",
-        image: `${process.env.PUBLIC_URL}/images/manchester-tourist.webp`,
+        image: `${import.meta.env.BASE_URL}images/manchester-tourist.webp`,
         description: "A visitor guide to Manchester's main attractions, with a built-in memory game.",
         technologies: ["HTML", "CSS", "Bootstrap", "JavaScript"],
         github: "https://github.com/hannahro15/Manchester-Tourist-Project",
@@ -68,7 +68,7 @@ export const solo_projects = [
     {
         id: "manchester_cattery",
         title: "Manchester Cattery",
-        image: `${process.env.PUBLIC_URL}/images/manchester-cattery.webp`,
+        image: `${import.meta.env.BASE_URL}images/manchester-cattery.webp`,
         description: "A responsive website for a fictional cattery, with service information and a contact form.",
         technologies: ["HTML", "CSS", "Bootstrap"],
         github: "https://github.com/hannahro15/Cattery-project",
@@ -81,7 +81,7 @@ export const open_source_projects = [
         id: "musical_match_saga",
         title: "Musical Match Saga",
         role: "Creator and Maintainer",
-        image: `${process.env.PUBLIC_URL}/images/musical-match-saga.png`,
+        image: `${import.meta.env.BASE_URL}images/musical-match-saga.png`,
         description: "A match-3 puzzle game where players swap musical notes across increasingly difficult levels. Started from a YouTube tutorial, then built with AI assistance (GitHub Copilot) for a lot of the game logic and Jest tests. Supports reduced-motion settings. Made open source in November 2026 (MIT), with merged pull requests from other developers.",
         technologies: ["JavaScript", "HTML", "CSS", "Jest", "ESLint"],
         status: "In Progress",
@@ -92,7 +92,7 @@ export const open_source_projects = [
         id: "open_source_discovery_platform",
         title: "Open Source Discovery Platform",
         role: "Creator and Maintainer",
-        image: `${process.env.PUBLIC_URL}/images/open-source-discovery-platform.webp`,
+        image: `${import.meta.env.BASE_URL}images/open-source-discovery-platform.webp`,
         description: "A site for finding small open source projects that want contributors. Maintainers submit projects, and each one is reviewed before it's listed. Started in December 2026 and open source from day one (MIT).",
         technologies: ["Next.js", "React", "TypeScript", "HTML", "Tailwind CSS", "Vercel"],
         status: "In Progress",
@@ -103,7 +103,7 @@ export const open_source_projects = [
         id: "classical_music_escape_room",
         title:"Classical Music Escape Room",
         role: "Creator and Maintainer",
-        image: `${process.env.PUBLIC_URL}/images/escape-room.webp`,
+        image: `${import.meta.env.BASE_URL}images/escape-room.webp`,
         description: "A virtual escape room with puzzles that test your knowledge of composers and musical concepts. Room images were generated with Google Gemini. Made open source in November 2026 (MIT), with good first issues for new contributors.",
         technologies: ["HTML", "CSS", "JavaScript", "React", "React Router", "Vite"],
         status: "In Progress",
@@ -116,7 +116,7 @@ export const hack_projects = [
      {
         id: "dating_events",
         title: "Dating Events",
-        image: `${process.env.PUBLIC_URL}/images/dating-events.webp`,
+        image: `${import.meta.env.BASE_URL}images/dating-events.webp`,
         description: "A site for discovering dating events across the UK, built for the Love.exe hackathon.",
         technologies: ["HTML", "CSS", "Tailwind CSS", "Python", "Django"],
         role: "Scrum Master",
@@ -127,7 +127,7 @@ export const hack_projects = [
      {
         id: "united_events",
         title: "United Events",
-        image: `${process.env.PUBLIC_URL}/images/united-events.webp`,
+        image: `${import.meta.env.BASE_URL}images/united-events.webp`,
         description: "A community site for finding LGBTQ+ events across the UK, built for an LGBTQ+ themed hackathon.",
         technologies: ["HTML", "CSS", "JavaScript", "Bootstrap", "Python", "Django"],
         role: "Scrum Master",
@@ -138,7 +138,7 @@ export const hack_projects = [
     {
         id: "purranormal",
         title: "Purranormal",
-        image: `${process.env.PUBLIC_URL}/images/purranormal.webp`,
+        image: `${import.meta.env.BASE_URL}images/purranormal.webp`,
         description: "A swipe-to-match app for cats, with user profiles, built for a Halloween hackathon.",
         technologies: ["HTML", "CSS", "JavaScript", "Bootstrap", "Python", "Django"],
         role: "Scrum Master",
@@ -149,7 +149,7 @@ export const hack_projects = [
     {
         id: "script_to_sound",
         title: "Script to Sound",
-        image: `${process.env.PUBLIC_URL}/images/script-to-sound.webp`,
+        image: `${import.meta.env.BASE_URL}images/script-to-sound.webp`,
         description: "A text-to-speech app that turns written text into audio, built for an accessibility hackathon.",
         technologies: ["HTML", "CSS", "JavaScript", "Bootstrap", "Python", "Django", "gTTS"],
         role: "Scrum Master",
@@ -160,7 +160,7 @@ export const hack_projects = [
     {
         id: "harmony_hub",
         title: "Harmony Hub",
-        image: `${process.env.PUBLIC_URL}/images/harmony-hub.webp`,
+        image: `${import.meta.env.BASE_URL}images/harmony-hub.webp`,
         description: "A music learning app with a virtual keyboard for practising notation, built for a classical music hackathon.",
         technologies: ["HTML", "CSS", "JavaScript", "Bootstrap"],
         role: "Participant",
@@ -170,7 +170,7 @@ export const hack_projects = [
     {
         id: "jedi_academy",
         title: "Jedi Academy",
-        image: `${process.env.PUBLIC_URL}/images/jedi-academy.webp`,
+        image: `${import.meta.env.BASE_URL}images/jedi-academy.webp`,
         description: "A Star Wars-themed site with three games: Wordle, Whack-a-Mole and a memory challenge.",
         technologies: ["HTML", "CSS", "JavaScript"],
         role: "Participant",
